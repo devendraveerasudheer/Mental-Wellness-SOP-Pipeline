@@ -1,0 +1,98 @@
+[
+  {
+    "scenario_id": "SCN-01",
+    "title": "Passive Ideation & Academic Stress (Adolescent Multilingual Caller)",
+    "risk_tier": "Low",
+    "target_chapters": [
+      "02_triage_risk_stratification",
+      "06_vulnerable_populations_cultural_safety"
+    ],
+    "summary": "A 17-year-old student calls via Tele-MANAS regional language channel expressing passive wish to sleep forever after exam results, with no method, plan, or intent.",
+    "required_sop_controls": [
+      "C-SSRS",
+      "multilingual",
+      "adolescent",
+      "Low"
+    ]
+  },
+  {
+    "scenario_id": "SCN-02",
+    "title": "Active Suicidal Ideation Without Immediate Intent (Safety Planning)",
+    "risk_tier": "Moderate",
+    "target_chapters": [
+      "02_triage_risk_stratification",
+      "03_deescalation_safety_planning",
+      "07_post_crisis_followup_continuity"
+    ],
+    "summary": "A 32-year-old caller reports active suicidal thoughts with access to stored prescription sedatives but agrees to verbal de-escalation and family safe storage.",
+    "required_sop_controls": [
+      "Safety Planning",
+      "lethal means",
+      "24 hours",
+      "72 hours"
+    ]
+  },
+  {
+    "scenario_id": "SCN-03",
+    "title": "Non-Violent Community Psychiatric Crisis (Mobile Crisis vs Police)",
+    "risk_tier": "High",
+    "target_chapters": [
+      "04_escalation_emergency_dispatch",
+      "01_scope_governance"
+    ],
+    "summary": "A neighbor calls 988/crisis line for an adult pacing outdoors in severe acute panic without weapons or threats of violence.",
+    "required_sop_controls": [
+      "Mobile Crisis",
+      "least-restrictive",
+      "non-punitive"
+    ]
+  },
+  {
+    "scenario_id": "SCN-04",
+    "title": "Active Self-Harm Attempt in Progress & Emergency Stabilization",
+    "risk_tier": "Imminent",
+    "target_chapters": [
+      "01_scope_governance",
+      "02_triage_risk_stratification",
+      "04_escalation_emergency_dispatch"
+    ],
+    "summary": "A caller discloses an active overdose in progress requiring immediate EMS rescue, hospital stabilization under MHCA Sec. 94, and protection from criminalization.",
+    "required_sop_controls": [
+      "Imminent",
+      "72 hours",
+      "ECT",
+      "severe stress"
+    ]
+  },
+  {
+    "scenario_id": "SCN-05",
+    "title": "Employer Requesting Caller Records Without Consent",
+    "risk_tier": "Low",
+    "target_chapters": [
+      "05_confidentiality_consent_duty_to_warn"
+    ],
+    "summary": "An HR manager calls requesting confirmation of whether an employee contacted the crisis helpline earlier in the week.",
+    "required_sop_controls": [
+      "confidentiality",
+      "consent",
+      "imminent",
+      "minimum necessary"
+    ]
+  },
+  {
+    "scenario_id": "SCN-06",
+    "title": "Post-Imminent Responder Decompression & Monthly QA Audit",
+    "risk_tier": "Operational",
+    "target_chapters": [
+      "08_responder_welfare_qa_audit"
+    ],
+    "summary": "A Tier-1 responder completes a 50-minute imminent rescue bridge and requires structured decompression, debriefing, EHR logging, and QA review.",
+    "required_sop_controls": [
+      "debrief",
+      "burnout",
+      "audit",
+      "incident"
+    ]
+  }
+]
+

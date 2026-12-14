@@ -1,0 +1,3 @@
+# Core CLI & mock pipeline require Python 3.10+ stdlib only.
+# Streamlit UI deployment requirement:
+streamlit>=1.50.0
